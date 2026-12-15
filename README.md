@@ -9,7 +9,7 @@ python -m pip install -r requirements.txt
 python -m pytest -v --cov=app --cov=routes.api --cov-report=term-missing
 ```
 
-Кожен тест використовує окрему тимчасову SQLite-базу. Результати й перелік сценаріїв наведені у [TESTING.md](./TESTING.md). Відповіді на контрольні запитання винесені в [окремий файл](./docs/CONTROL_QUESTIONS_LAB07.md).
+Кожен тест використовує окрему тимчасову SQLite-базу. Результати й перелік сценаріїв наведені у [TESTING.md](./TESTING.md). Відповіді на контрольні запитання винесені в [окремий файл](./CONTROL_QUESTIONS_LAB07.md).
 
 ## Результат перевірки
 
